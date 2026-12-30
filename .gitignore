@@ -22,3 +22,6 @@ Thumbs.db
 
 # Project datasets - restricted redistribution
 data/raw/indian_tech_jobs_2026.csv
+
+# Processed dataset derived from restricted source data
+data/processed/indian_tech_jobs_cleaned.csv
